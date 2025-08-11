@@ -4,13 +4,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+  <title>Ryder VR Scene</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  <script src="https://unpkg.com/aframe-environment-component/dist/aframe-environment-component.min.js"></script>
 </head>
 
 <body>
-  Hello world
-  <script src="script.js"></script>
+<a-scene>
+  <!--environment-->
+  <a-entity environment="preset: starry; dressingAmount:100;skyColor:black;dressing:trees; groundColor:white;groundColor2:lightblue;dressingColor:white;groundTexture:walkernoise;dressingScale:2;skyType:atmosphere;"></a-entity>
+  <!--Museum-->
+  <!-- Museum floor starts here -->
+ <a-box id="floor" position="0 0 0" scale="10.5 10.5 0.1" color="lightblue" rotation="90 0 0"></a-box>
+  <!-- Museum walls -->
+  <a-box id="box1" position="0 1.473 4.907" rotation="0 0 0" scale="10 3 0.2" color="white"></a-box>
+  <a-box id="box2" position="0 1.473 -4.907" rotation="0 0 0" scale="10 3 0.2" color="white"></a-box>
+  <a-box id="box3" position="5.049 1.454 -0.008" rotation="0 -90 0" scale="10 3 0.2" color="white"></a-box>
+  <a-box id="box4" position="-5.049 1.454 -0.008" rotation="0 -90 0" scale="10 3 0.2" color="white"></a-box>
+  <!-- Museum roof -->
+  <a-cylinder id="triangle_front" segments-radial="3" position="0 3.874 4.907" rotation="-90 0 0" scale="5.774 0.2 1.8" color="silver"></a-cylinder>
+  <a-cylinder id="triangle_front" segments-radial="3" position="0 3.874 -4.907" rotation="-90 0 0" scale="5.774 0.2 1.8" color="silver"></a-cylinder>
+  <a-box id="roof3_right" position="2.580 4.328 0" rotation="28.433 90 0" scale="10.931 0.20 6.110" color="silver"></a-box>
+   <a-box id="roof4_left" position="-2.599 4.321 -0.017" rotation="28.433 -90 0" scale="10.931 0.20 6.110" color="silver"></a-box>
+
+     <a-plane id="art1" src="images/mtb_image.jpg" scale="3 3 0.05" rotation="0 0 0" position="-0.197 1.531 -4.792"></a-plane>
+
+   <a-plane id="art2" src="images/maori_flag.png" scale="3 3 0.05" rotation="0 90.000 0" position="-4.829 1.531 0.000""></a-plane>
+
+  <a-obj-model id="3dModel1" src="images/tinker.obj" mtl="images/obj.mtl" position="0 0 0" rotation="-90 0 0" scale=".03 .03 .03"></a-obj-model>
+  
+  <a-plane id="art3" src="images/messi.jpg" scale="3 3 0.05" rotation="0 180 0" position="-0.197 1.531 4.801"></a-plane>
+
+   <a-obj-model id="3dModel2" src="images/tinker1.obj" mtl="images/obj1.mtl" position="1.563 1.744 0.261" rotation="360.000 -89.970 0.020" scale=".03 .03 .03"></a-obj-model>
+</a-scene>
 </body>
 
 </html>
